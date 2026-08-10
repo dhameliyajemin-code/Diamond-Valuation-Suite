@@ -1,0 +1,22 @@
+{
+  "name": "Diamond Valuation Suite",
+  "short_name": "Valuation Suite",
+  "description": "Premium Diamond Valuation Suite (R2P & P2R Cost sheets)",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./P2R/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "./P2R/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}

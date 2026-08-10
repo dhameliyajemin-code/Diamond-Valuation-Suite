@@ -1,0 +1,12 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# MS Office temporary files
+~$*.xlsx
+
+# Local user/system files
+*.log
+.vscode/
+.idea/
