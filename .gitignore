@@ -1,11 +1,7 @@
-# OS metadata
-.DS_Store
-Thumbs.db
-Desktop.ini
+# Ignore everything in this repository by default
+*
 
-# Logs
-*.log
-
-# Editor configurations
-.vscode/
-.idea/
+# Allow only these specific files to be tracked
+!.gitignore
+!index.html
+!gitpush.bat
